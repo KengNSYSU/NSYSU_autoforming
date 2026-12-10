@@ -6,6 +6,9 @@ safari: 左鍵->檢視元件->底下console直接貼上
 
 chrome: 左鍵->檢查->找console後直接貼上
 
+part1 是教學意見調查
+part2 是學習成效
+
 ----------
 **目前學習成效bug應該挺多的，得手動bebug**
 
