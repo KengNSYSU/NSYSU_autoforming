@@ -8,4 +8,5 @@ chrome: 左鍵->檢查->找console後直接貼上
 
 ----------
 **目前學習成效bug應該挺多的，得手動bebug**
+
 歡迎丟pr 或email我:b123040031@g-mail.nsysu.edu.tw
