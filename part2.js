@@ -9,6 +9,9 @@ document.querySelector('input[data-name="selectItemANS_5"][value="1"]')?.click()
 document.querySelector('input[data-name="selectItemANS_6"][value="1"]')?.click();
 document.querySelector('input[data-name="selectItemANS_7"][value="1"]')?.click();
 document.querySelector('input[data-name="selectItemANS_8"][value="1"]')?.click();
+document.querySelector('input[data-name="selectItemANS_9"][value="1"]')?.click();
+document.querySelector('input[data-name="selectItemANS_10"][value="1"]')?.click();
+document.querySelector('input[data-name="selectItemANS_11"][value="1"]')?.click();
 document.querySelector('input[data-name="selectItemMULT_Ans_25"][value="13"]')?.click();
 document.querySelector('input[data-name="selectItemMULT_Ans_26"][value="23"]')?.click();
 document.querySelector('input[data-name="selectItemMULT_Ans_27"][value="33"]')?.click();

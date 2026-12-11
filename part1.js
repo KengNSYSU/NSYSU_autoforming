@@ -32,3 +32,9 @@ document.querySelector('input[data-name="selectItemANS_34"][value="13"]')?.click
 document.querySelector('input[data-name="selectItemANS_35"][value="13"]')?.click();
 document.querySelector('input[data-name="selectItemANS_36"][value="13"]')?.click();
 document.querySelector('input[data-name="selectItemANS_37"][value="13"]')?.click();
+
+//繳交按鈕
+
+setTimeout(() => {
+    document.querySelector('input[type="submit"][value="送出"]')?.click();
+}, 500);
